@@ -1,0 +1,10 @@
+<article class="task-card" [class.completed]="tarea().completed" (click)="onClick()" >
+    <header class="task-header">
+        <h2 class="task-title">{{tarea().title}}</h2>
+        <span class="status">{{tarea().completed? "completada" : "pendiente"}}</span>
+    </header>
+    <section class="task-body">
+        <p class="task-desc">{{tarea().description}}</p>
+    </section>
+</article>
+

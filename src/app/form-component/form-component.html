@@ -1,0 +1,26 @@
+<section  class="form-container">
+<h2>Cargar nueva tarea</h2>
+<form [formGroup]="group" (ngSubmit)="sumbit()">
+<!-- Campo: Título -->
+<div class="form-group">
+<label for="title">Título de la tarea</label>
+<input formControlName="title" id="title" type="text">
+@if (getTitle().touched && getTitle().invalid) {
+    <small> Debe tener al menos 3 caracteres </small>
+}
+</div>
+<!-- Campo: Descripción -->
+<div class="form-group">
+<label for="description">Descripción</label>
+<textarea formControlName="description" id="description" rows="4"> </textarea>
+@if (getDesc().touched && getDesc().invalid) {
+    <small> Este campo es obligatorio </small>
+}
+
+</div>
+<!-- Botón -->
+<div class="form-actions">
+<button [disabled]="group.invalid" type="submit">Guardar tarea</button>
+</div>
+</form>
+</section>

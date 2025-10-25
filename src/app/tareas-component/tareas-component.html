@@ -1,0 +1,4 @@
+@for (t of tareas(); track t.id) {
+<app-tarea-card-component (statusChange)="updateTask($event)" [tarea]="t"></app-tarea-card-component>
+}
+

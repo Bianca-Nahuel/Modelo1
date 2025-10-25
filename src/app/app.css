@@ -1,0 +1,60 @@
+/* --- Estilos generales --- */
+:host {
+display: flex;
+flex-direction: column;
+min-height: 100vh;
+font-family: Arial, Helvetica, sans-serif;
+background-color: #f5f5f5;
+}
+/* --- Navbar --- */
+header {
+background-color: #1976d2;
+color: white;
+padding: 1rem 2rem;
+box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+.navbar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.logo {
+font-size: 1.3rem;
+font-weight: bold;
+margin: 0;
+}
+.nav-links {
+list-style: none;
+display: flex;
+gap: 1.5rem;
+margin: 0;
+padding: 0;
+}
+.nav-links a {
+color: white;
+text-decoration: none;
+font-weight: 500;
+transition: opacity 0.2s ease;
+}
+.nav-links a:hover {
+opacity: 0.8;
+}
+.active {
+border-bottom: 2px solid white;
+}
+/* --- Contenido principal --- */
+.main-content {
+flex: 1;
+padding: 2rem;
+max-width: 800px;
+margin: 0 auto;
+}
+
+/* --- Footer --- */
+footer {
+background-color: #222;
+color: #ccc;
+text-align: center;
+padding: 1rem 0;
+font-size: 0.9rem;
+}
